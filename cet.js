@@ -56,3 +56,18 @@ function participante_valida(){
     }
 }
 // ACTIVIDAD 6
+function receta_budin(){
+    let faltantes = []
+    let ingredientes = ["Huevos", "azucar", "harina", "aceite", "esencia de vainilla"]
+    for (let ingrediente of ingredientes){
+        let respuesta = prompt("¿Tengo"+ " "+ ingrediente + " " +"?").toLocaleLowerCase()
+        if (respuesta == "si"){
+            continue
+        }else{
+            faltantes.push(ingrediente) 
+        }
+        for (let ingrediente of faltantes) {
+            console.log(ingrediente)
+    }
+}
+}
